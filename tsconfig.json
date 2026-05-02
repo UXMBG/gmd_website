@@ -66,6 +66,6 @@
     "**/*.mts",
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts"
-  ],
+, "app/layout.js"  ],
   "exclude": ["node_modules"]
 }
