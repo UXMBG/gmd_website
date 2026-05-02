@@ -43,8 +43,8 @@ const servicesData = [
 
 const ServiceSection = () => {
   return (
-    <section className="py-12 bg-gray-50 dark:bg-white dark:text-white">
-      <div className="max-w-7xl mx-auto px-4">
+    <section className="py-20 bg-white">
+      <div className="max-w-7xl mx-auto px-6">
         <SectionHeading
           sectiontitle="What We Offer?"
           subtitle="Keeping your car running at its best with expert workmanship and attention to detail."
