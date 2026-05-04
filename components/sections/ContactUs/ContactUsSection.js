@@ -18,11 +18,12 @@ const locations = {
   },
   DEFAULT: {
     state: 'Australia',
-    phone: '+61 400 000 000',
+    phone: '0455 626 183',
     email: 'info@gmdautogroup.com',
     address: 'Australia',
   },
 }
+
 
 const ContactUsSection = () => {
   const [location, setLocation] = useState(locations.DEFAULT)
