@@ -9,7 +9,7 @@ import Link from "next/link";
 
 const stats = [
   { value: "2023", label: "Founded" },
-  { value: "500+", label: "Vehicles Repaired" },
+  { value: "3000+", label: "Vehicles Repaired" },
   { value: "2", label: "Locations" },
   { value: "100%", label: "Australian Owned" },
 ];
@@ -211,7 +211,7 @@ const AboutUsSection = () => {
             </div>
 
             {/* IMAGE 1 */}
-            <div data-aos="fade-left" className="img-frame" suppressHydrationWarning>
+            <div data-aos="fade-left" className="" suppressHydrationWarning>
               <div
                 className="relative w-full rounded overflow-hidden bg-gray-50"
                 style={{ height: "480px", zIndex: 1 }}
@@ -268,7 +268,7 @@ const AboutUsSection = () => {
           <div className="grid md:grid-cols-2 gap-20 items-center">
 
             {/* IMAGE 2 */}
-            <div data-aos="fade-right" className="img-frame" suppressHydrationWarning>
+            <div data-aos="fade-right" className="" suppressHydrationWarning>
               <div
                 className="relative w-full rounded overflow-hidden bg-gray-50"
                 style={{ height: "480px", zIndex: 1 }}
@@ -302,7 +302,7 @@ const AboutUsSection = () => {
                   "Australian owned and operated since 2023",
                   "Full collision, mechanical & insurance repair services",
                   "Transparent pricing with no hidden costs",
-                  "Servicing WA & TAS with local expertise",
+                  "Servicing across Australia with with local expertise.",
                   "Every repair meets Australian safety standards",
                 ].map((item, i) => (
                   <div
