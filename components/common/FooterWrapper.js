@@ -24,7 +24,7 @@ export default async function FooterWrapper() {
 
       if (data.status === "success") {
         const r = data.region || "";
-        console.log("📍 Region from API:", r);
+        console.log("Region from API:", r);
 
         // ✅ match both short code AND full name just in case
         if (r === "WA" || r === "Western Australia") region = "WA";
@@ -32,7 +32,7 @@ export default async function FooterWrapper() {
       }
     }
   } catch (err) {
-    console.error("❌ IP lookup failed:", err);
+    console.error("IP lookup failed:", err);
   }
 
   console.log("✅ Final region:", region);
