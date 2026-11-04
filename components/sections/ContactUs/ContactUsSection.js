@@ -18,7 +18,7 @@ const locations = {
   },
   DEFAULT: {
     state: 'Australia',
-    phone: '0455 626 183',
+    phone: '1300 029 187',
     email: 'info@gmdautogroup.com',
     address: 'Australia',
   },
